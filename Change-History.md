@@ -4,6 +4,8 @@
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
 
+* [#9](https://github.com/eblondel/cleangeo/issues/9) Support for advanced polygonation cleaning method
+
 ### [cleangeo 0.1](https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed)
 
 ### **_0.1-2_**
