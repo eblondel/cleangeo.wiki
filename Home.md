@@ -114,12 +114,39 @@ install_github("eblondel/cleangeo", ref= "v0.1-2")
 <a name="inspecting_geoms"/>
 #### 6.2 Inspecting geometries from spatial objects
 
-TODO
+Let's load some sample data in R:
+
+``
+require(maptools)
+file <- system.file("extdata", "example.shp", package = "cleangeo")
+sp <- readShapePoly(file)
+``
+
+``cleangeo`` first allows to inspect spatial objects, and detect eventual issues:
+
+``
+sp.report <- clgeo_CollectionReport(sp)
+sp.summary <- clgeo_SummaryReport(sp.report)
+``
+
+The output indicates that 2 spatial objects have a problem of geometry validity.
 
 <a name="cleaning_geoms"/>
 #### 6.2 Cleaning geometries from spatial objects
 
-TODO
+Cleaning spatial objects is very easy:
+
+``
+sp.fixed <- clgeo_Clean(sp, verbose = TRUE)
+``
+
+Let's analyse the new spatial objects:
+
+``
+sp.fixed.report <- clgeo_CollectionReport(sp.fixed)
+sp.fixed.summary <- clgeo_SummaryReport(sp.fixed.report)
+``
+And that's it! Now your spatial objects have clean geometries, you can safely do some spatial data processing on it. 
 
 <a name="package_issues"/>
 ### 7. Issue reporting
