@@ -10,7 +10,7 @@ If you wish to sponsor cleangeo, do not hesitate to [contact me](mailto:emmanuel
 
 ***
 
-For this, please use the DOI [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.31807.svg)](http://dx.doi.org/10.5281/zenodo.31807)
+For citation, please use the DOI [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.31807.svg)](http://dx.doi.org/10.5281/zenodo.31807)
 
 Do you need support to use ``cleangeo``? You may consider to:
 * ask on [http://stackoverflow.com](http://stackoverflow.com/search?tab=newest&q=cleangeo)
@@ -37,7 +37,19 @@ Do you use ``cleangeo``? your feedback is welcome! You may consider to:
 ### 1. Overview and vision
 ***
 
-TODO
+R provides a lot of facilities to read and manipulate spatial data. We can mention some packages such as:
+
+* ``sp``, which provides a set of classes and methods to handle spatial objects
+* ``maptools``, a set of tools for reading and handling Spatial Objects
+* ``rgdal``, which provides an interface to the well-known [Geospatial Data Abstraction Library (GDAL)](http://www.gdal.org/)
+* ``rgeos``, which provides an interface to the widely used [Geometry Engine, Open Source (GEOS)](http://trac.osgeo.org/geos/) library. 	  	
+  	
+The main problem comes when spatial objects do not have valid geometries, or expose different types of geometry errors (e.g. orphaned holes), which prevents any easy spatial data processing.  	
+  	
+``cleangeo`` was built in order:
+
+* to facilitate handling and catching rgeos geometry issues
+* to provide a tool to **clean** and **validate** the spatial objects, prior any geoprocessing
 
 <a name="package_status"/>
 ### 2. Development status
