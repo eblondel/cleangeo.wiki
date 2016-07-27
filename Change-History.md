@@ -24,3 +24,8 @@
 ### **_0.1_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=cleangeo)
+
+* [#4](https://github.com/eblondel/cleangeo/issues/4) Provide set of unit tests 	
+* [#3](https://github.com/eblondel/cleangeo/issues/3) Improve namings / usability of current functions
+* [#2](https://github.com/eblondel/cleangeo/issues/2) Generate Rd for existing functions using Roxygen2 
+* [#1](https://github.com/eblondel/cleangeo/issues/1) Create package structure & import base functions 
