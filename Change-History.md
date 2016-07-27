@@ -12,7 +12,7 @@
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=cleangeo)
 
-* Several minor fixes in ``clgeo_Clean` function`
+* Several minor fixes in ``clgeo_Clean`` function
 
 ### **_0.1-1_**
 
