@@ -18,13 +18,14 @@
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=cleangeo)
 
-* [#8](https://github.com/eblondel/cleangeo/issues/8) Provide vignette for publication in CRAN
+* [#8](https://github.com/eblondel/cleangeo/issues/8) Publish vignette to CRAN
 * [#7](https://github.com/eblondel/cleangeo/issues/7) Fix issues with spatial polygon IDs
 
 ### **_0.1_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=cleangeo)
 
+* [#5](https://github.com/eblondel/cleangeo/issues/5) Prepare quickstart vignette
 * [#4](https://github.com/eblondel/cleangeo/issues/4) Provide set of unit tests 	
 * [#3](https://github.com/eblondel/cleangeo/issues/3) Improve namings / usability of current functions
 * [#2](https://github.com/eblondel/cleangeo/issues/2) Generate Rd for existing functions using Roxygen2 
