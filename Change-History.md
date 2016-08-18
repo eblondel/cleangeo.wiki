@@ -1,8 +1,8 @@
 ### [cleangeo 0.2](https://github.com/opensdmx/rsdmx/issues?milestone=2) - ONGOING
 
-#### **_0.2_**
+### **_0.2_**
 
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
+[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=cleangeo)
 
 * [#9](https://github.com/eblondel/cleangeo/issues/9) Support for advanced polygonation cleaning method
 
