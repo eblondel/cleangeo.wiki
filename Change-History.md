@@ -1,5 +1,12 @@
 ### [cleangeo 0.2](https://github.com/opensdmx/rsdmx/issues?milestone=2) - ONGOING
 
+### **_0.2-1_**
+
+[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=cleangeo)
+
+* [#14](https://github.com/eblondel/cleangeo/issues/14) Improve logging for cleaning operations 
+* [#13](https://github.com/eblondel/cleangeo/issues/13) Fix issues with polygonation cleaning algorithm
+
 ### **_0.2_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=cleangeo)
