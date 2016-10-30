@@ -4,6 +4,8 @@
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=cleangeo)
 
+* [#17](https://github.com/eblondel/cleangeo/issues/17) Update R Travis CI configuration in Github
+* [#16](https://github.com/eblondel/cleangeo/issues/16) Support of ``gIsValid`` wrapper + improve handling GEOS exceptions
 * [#14](https://github.com/eblondel/cleangeo/issues/14) Improve logging for cleaning operations 
 * [#13](https://github.com/eblondel/cleangeo/issues/13) Fix issues with polygonation cleaning algorithm
 
