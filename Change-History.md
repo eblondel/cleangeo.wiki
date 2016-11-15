@@ -2,7 +2,7 @@
 
 ### **_0.2-1_**
 
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-submitted-orange.svg)](https://cran.r-project.org/package=cleangeo)
+[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=cleangeo)
 
 * [#17](https://github.com/eblondel/cleangeo/issues/17) Update R Travis CI configuration in Github
 * [#16](https://github.com/eblondel/cleangeo/issues/16) Support of ``gIsValid`` wrapper + improve handling GEOS exceptions
