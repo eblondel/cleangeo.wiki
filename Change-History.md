@@ -1,5 +1,11 @@
 ### [cleangeo 0.2](https://github.com/opensdmx/rsdmx/issues?milestone=2) - ONGOING
 
+### **_0.2-2_**
+
+[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=cleangeo)
+
+* [#22](https://github.com/eblondel/cleangeo/issues/22) Error with NULL polygons during cleaning
+
 ### **_0.2-1_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=cleangeo)
