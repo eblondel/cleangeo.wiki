@@ -34,6 +34,7 @@ Do you use ``cleangeo``? your feedback is welcome! You may consider to:
 [**7. Issue reporting**](#package_issues)<br/>
 
 <a name="package_overview"/>
+
 ### 1. Overview and vision
 ***
 
@@ -52,6 +53,7 @@ The main problem comes when spatial objects do not have valid geometries, or exp
 * to provide a tool to **clean** and **validate** the spatial objects, prior any geoprocessing
 
 <a name="package_status"/>
+
 ### 2. Development status
 ***
 
@@ -64,6 +66,7 @@ Check the [Change History] (https://github.com/eblondel/cleangeo/wiki/Change-His
 Check also the [**success stories**](#success_stories) to see how and where **cleangeo** is used!
 
 <a name="success_stories"/>
+
 ### 3. Success stories
 ***
 
@@ -77,6 +80,7 @@ Some projects using ``cleangeo``:
 * [EU FP7 CityPulse Project](https://github.com/CityPulse)
 
 <a name="package_credits"/>
+
 ### 4. Credits
 ***
 
@@ -85,6 +89,7 @@ Did you use ``cleangeo`` in your work?
 We would be very grateful if you can add a citation in your published work. By citing ``cleangeo``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, please use the DOI [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.31807.svg)](http://dx.doi.org/10.5281/zenodo.31807)
 
 <a name="package_development_funding"/>
+
 ### 5. Project Fundings
 ***
 
@@ -92,17 +97,13 @@ The [cleangeo](https://github.com/eblondel/cleangeo) package is borned from a vo
 
 Currently, the project is seeking for **funding opportunities** in order to make the package growing with **new functionalities**, **improvements**, guarantee a **quality maintenance** of the R package and users support, hence ensuring the sustainability of the [cleangeo](https://github.com/eblondel/cleangeo) project. If you wish to make a **donation** to acknowledge for the work accomplished so far, please contact us.
 
-Here below a list of enhancements for which we seek funds:
-
-Task	    | Description | Ticket
-------------|-------------| ------
-			|			  |
-
 <a name="user_guide"/>
+
 ### 6. User guide
 ***
 
 <a name="install_guide"/>
+
 #### 6.1 How to install cleangeo in R
 
 Package can be installed either from Github (latest)
@@ -144,6 +145,7 @@ sp.summary <- clgeo_SummaryReport(sp.report)
 The output indicates that 2 spatial objects have a problem of geometry validity.
 
 <a name="cleaning_geoms"/>
+
 #### 6.2 Cleaning geometries from spatial objects
 
 Cleaning spatial objects is very easy:
@@ -161,6 +163,7 @@ sp.fixed.summary <- clgeo_SummaryReport(sp.fixed.report)
 And that's it! Now your spatial objects have clean geometries, you can safely do some spatial data processing on it. 
 
 <a name="package_issues"/>
+
 ### 7. Issue reporting
 ***
 
