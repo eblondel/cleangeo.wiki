@@ -125,6 +125,7 @@ install_github("eblondel/cleangeo", ref= "v0.1-2")
 ```
 
 <a name="inspecting_geoms"/>
+
 #### 6.2 Inspecting geometries from spatial objects
 
 Let's load some sample data in R:
