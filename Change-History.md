@@ -2,8 +2,9 @@
 
 ### **_0.2-2_**
 
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=cleangeo)
+[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-submitted-orange.svg)](https://cran.r-project.org/package=cleangeo)
 
+* [#25](https://github.com/eblondel/cleangeo/issues/25) tests fails with new version of sp
 * [#22](https://github.com/eblondel/cleangeo/issues/22) Error with NULL polygons during cleaning
 
 ### **_0.2-1_**
